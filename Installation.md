@@ -41,8 +41,9 @@ Scoop installs the portable zip and keeps its `Data` folder between updates; it 
 
 ## winget
 
-`winget install BrainCluster.VibeSalamander`, once the package is in the winget catalog (versions after 0.7.0 install
-with the installer).
+```powershell
+winget install BrainCluster.VibeSalamander
+```
 
 ## Updating
 
